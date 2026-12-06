@@ -16,7 +16,7 @@ jobs:
       - name: Call a public API and save the result
         run: |
           mkdir -p data
-          ZEN=$(curl -s https://api.github.com/zen)
+          ZEN=$(curl -s -H "Authorization: Bearer ${{ github.token }}" https://api.github.com/zen)
           NOW=$(date -u +"%Y-%m-%d %H:%M UTC")
           echo "$NOW | $ZEN" >> data/log.txt
           echo "$NOW | $ZEN"
