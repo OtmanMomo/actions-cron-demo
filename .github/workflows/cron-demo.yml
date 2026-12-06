@@ -1,0 +1,29 @@
+name: Cron demo
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours (UTC), minute 17
+  workflow_dispatch:          # lets you press "Run workflow" by hand
+
+permissions:
+  contents: write
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Call a public API and save the result
+        run: |
+          mkdir -p data
+          ZEN=$(curl -s https://api.github.com/zen)
+          NOW=$(date -u +"%Y-%m-%d %H:%M UTC")
+          echo "$NOW | $ZEN" >> data/log.txt
+          echo "$NOW | $ZEN"
+      - name: Commit the result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/log.txt
+          git commit -m "tick: $(date -u +%F\ %H:%M)" || echo "nothing to commit"
+          git push
