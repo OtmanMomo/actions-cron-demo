@@ -14,3 +14,4 @@
 2026-12-13 21:55 UTC | It's not fully shipped until it's fast.
 2026-12-14 14:29 UTC | Favor focus over features.
 2026-12-15 14:09 UTC | Responsive is better than fast.
+2026-12-16 08:41 UTC | Half measures are as bad as nothing at all.
