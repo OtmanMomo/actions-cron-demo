@@ -24,3 +24,4 @@
 2026-12-18 22:10 UTC | Favor focus over features.
 2026-12-19 05:27 UTC | Keep it logically awesome.
 2026-12-19 12:29 UTC | It's not fully shipped until it's fast.
+2026-12-19 21:28 UTC | Non-blocking is better than blocking.
