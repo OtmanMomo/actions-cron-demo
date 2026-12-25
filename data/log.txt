@@ -38,3 +38,4 @@
 2026-12-23 23:12 UTC | Practicality beats purity.
 2026-12-24 06:22 UTC | Half measures are as bad as nothing at all.
 2026-12-24 18:55 UTC | It's not fully shipped until it's fast.
+2026-12-25 06:24 UTC | Mind your words, they are important.
